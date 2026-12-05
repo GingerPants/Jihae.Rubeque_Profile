@@ -1,30 +1,28 @@
-<h2> Hey there! I'm Ji-Hae. <img src="https://user-images.githubusercontent.com/42025150/96602493-5bb6ed80-12f3-11eb-854d-ff4ee0121e04.gif" width="50"></h2>
+# Ji-Hae Rubeque
 
-I am seeking a job as a Frontend Developer. So here I'd like to introduce myself.
-<h3> 👩‍ About Me </h3>
-<img align="right" alt="GIF" src="https://user-images.githubusercontent.com/42025150/97428490-53c00480-1916-11eb-81a0-c2fae61c0dc1.gif" width="300"/>
-  
-  
-- 🎓 &nbsp; <b>Education: Bachelor of Engineering in Computer Engineering</b> at Seoul Digital University
-- 👄 &nbsp; <b>Language:</b> Korean(native), English(fluent), German(good)
-- 🎨 &nbsp; <b>Hobby:</b> Badminton, Riding a bicycle, TaeBo, Swimming, Puzzle
-- 🏡 &nbsp; <b>Where I live:</b> Frankfurt, Germany
+### IT Administration · Endpoint Management
 
+I’m an IT Administrator based in Frankfurt, Germany, with hands-on experience supporting Windows clients and servers. I’m interested in IT support, system administration, and endpoint management roles, and I document practical projects to show how I approach administration and troubleshooting.
 
-<h3>🛠 Tech Stack</h3>
+## What I work with
 
-- 🧰 &nbsp; Packet Tracer(Cisco) | MySQL | Oracle DB 
-- 💻 &nbsp; Java | C | Python
-- 🌐 &nbsp; HTML5 | CSS | JavaScript | Android 
-- 🔧 &nbsp; vsCode | Eclipse | Visual Studio | Android Studio  
+- Windows client and server support
+- ACMP software distribution and inventory
+- Active Directory user and permission administration
+- WSUS and Windows update troubleshooting
+- PowerShell for administrative tasks
+- Basic Linux administration
 
+## Current focus
 
+I’m building practical skills in endpoint management, Windows administration, Linux, virtualization, and IT security through hands-on learning and lab work.
 
-<br>
+## Background
 
+- B.Eng. in Computer Engineering, Seoul Digital University
+- Korean (C2) · English (C1) · German (B1–B2)
+- Based in Frankfurt, Germany
 
-</br>
+## Interests
 
-
-<h3> <a href="mailto:jihae.rubeque@gmail.com" target="_blank" rel="noopener noreferrer"> 📧 email Me </a>
-</p> </h3>
+Plastic model building and painting · Sailing · Cycling
